@@ -1,0 +1,50 @@
+# Shoplifting Detection System - Requirements
+# Python 3.8+ required
+# Install with: pip install -r requirements.txt
+
+# ============================================================
+# CORE DEPENDENCIES
+# ============================================================
+
+# Deep Learning Framework
+torch==2.2.0              # PyTorch for deep learning
+torchvision==0.17.0       # Computer vision utilities for PyTorch
+
+# YOLOv8 - Object Detection Model
+ultralytics>=8.0.0        # Ultralytics YOLOv8 for object detection
+
+# ============================================================
+# COMPUTER VISION
+# ============================================================
+
+# OpenCV - Image processing and video capture
+opencv-python>=4.5.0      # Core OpenCV library
+imutils>=0.5.4            # Convenience functions for OpenCV
+
+# Image Processing
+Pillow>=8.0.0             # Python Imaging Library
+numpy>=1.21.0             # Numerical computing
+
+# ============================================================
+# WEB FRAMEWORK
+# ============================================================
+
+Flask>=2.0.0              # Web framework for dashboard and API
+
+# ============================================================
+# UTILITIES
+# ============================================================
+
+scipy>=1.7.0              # Scientific computing
+python-json-logger>=2.0.0 # JSON logging for analytics
+
+# ============================================================
+# OPTIONAL PERFORMANCE ENHANCEMENTS
+# ============================================================
+
+# GPU Acceleration (Optional)
+# If you have NVIDIA GPU, install CUDA-compatible PyTorch:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+
+# For better detection performance on CPU:
+# pip install onnx onnxruntime  # For ONNX model acceleration
